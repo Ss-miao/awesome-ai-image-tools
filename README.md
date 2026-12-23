@@ -30,6 +30,17 @@ Best-in-class text rendering inside images. Subscription tiers.
 ### 4. FLUX (via providers)
 Strong open-weights base model, quality depends heavily on the host.
 
+
+### 5. MartLLM — martllm.com
+
+Aggregator with an MCP endpoint, so an agent can call it directly. Not China-direct: USD prepaid, no Alipay.
+
+- **Models:** 288 image models over 35 vendors (FLUX, Ideogram, Seedream, Qwen, Midjourney, Recraft, Bria), plus video, music and speech on the same key.
+- **Billing:** prepaid, per call. Each call is quoted first and a `max_cost` ceiling refuses anything above the quote, so a batch cannot overspend. No subscription.
+- **Price:** from $5 prepaid; a small FLUX render is about $0.0102. No free tier.
+- **Payment:** card. Prices and the model list work without an account.
+- **Catch worth knowing:** closed source and 1 GitHub star. The public part is an MIT plugin, not the service.
+
 ---
 
 ## Comparison
@@ -40,6 +51,7 @@ Strong open-weights base model, quality depends heavily on the host.
 | Midjourney | No | Subscription | Own model | No / No |
 | Ideogram | No | Subscription | Own model | No / No |
 | FLUX hosts | Varies | Varies | FLUX | Varies |
+| MartLLM | No | Prepaid pay-per-call, per-call quote with a ceiling | 35 vendors incl. FLUX, Ideogram, Seedream, Qwen | No / No |
 
 ---
 
